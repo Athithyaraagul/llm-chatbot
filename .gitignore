@@ -1,0 +1,12 @@
+# Environment files
+.env
+groq/.env
+vertexai/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit and cache folders
+.streamlit/
+.cache/
